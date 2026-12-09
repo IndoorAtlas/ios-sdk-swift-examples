@@ -1,0 +1,24 @@
+{
+  "originHash" : "23c7dced30e2d71e3f95fecc97359340cca31a63c2227fe1fde3c88a7569ed96",
+  "pins" : [
+    {
+      "identity" : "ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/IndoorAtlas/ios-spm",
+      "state" : {
+        "revision" : "ab80263558fa06bbe01f5f9717acf2aa34159d46",
+        "version" : "3.8.1"
+      }
+    },
+    {
+      "identity" : "svprogresshud",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SVProgressHUD/SVProgressHUD",
+      "state" : {
+        "revision" : "c33f7c775ba7feea6047a1fc3257f2e5863b44f7",
+        "version" : "2.3.1"
+      }
+    }
+  ],
+  "version" : 3
+}

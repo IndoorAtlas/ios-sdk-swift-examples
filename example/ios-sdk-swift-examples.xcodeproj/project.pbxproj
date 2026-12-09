@@ -3,15 +3,16 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		29C63965501CBD4771C78781 /* Pods_ios_sdk_swift_examples.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 51BEBAA7CF12D82EF91D31DC /* Pods_ios_sdk_swift_examples.framework */; };
 		47D8E3E12727AA6C003708E6 /* ThirdPartyArViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D8E3E02727AA6C003708E6 /* ThirdPartyArViewController.swift */; };
 		492153432681F4C500BAC68D /* ArViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492153422681F4C500BAC68D /* ArViewController.swift */; };
 		4921534D26820F0200BAC68D /* Models.scnassets in Resources */ = {isa = PBXBuildFile; fileRef = 4921534C26820F0200BAC68D /* Models.scnassets */; };
 		85E332172170763D00899479 /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85E332162170763D00899479 /* MapViewController.swift */; };
+		A20000012D00000100BBBBBB /* IndoorAtlas in Frameworks */ = {isa = PBXBuildFile; productRef = A20000032D00000100BBBBBB /* IndoorAtlas */; };
+		A20000022D00000100BBBBBB /* SVProgressHUD in Frameworks */ = {isa = PBXBuildFile; productRef = A20000052D00000100BBBBBB /* SVProgressHUD */; };
 		BC4017AF1CBCF00D007332F4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4017AE1CBCF00D007332F4 /* AppDelegate.swift */; };
 		BC4017B41CBCF00D007332F4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BC4017B21CBCF00D007332F4 /* Main.storyboard */; };
 		BC4017B61CBCF00D007332F4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC4017B51CBCF00D007332F4 /* Assets.xcassets */; };
@@ -23,12 +24,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		37D70F96E9627BD7CA6C0887 /* Pods-ios-sdk-swift-examples.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ios-sdk-swift-examples.debug.xcconfig"; path = "Pods/Target Support Files/Pods-ios-sdk-swift-examples/Pods-ios-sdk-swift-examples.debug.xcconfig"; sourceTree = "<group>"; };
-		3D87ADC8456ADF0CD3DD2634 /* Pods-ios-sdk-swift-examples.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ios-sdk-swift-examples.release.xcconfig"; path = "Pods/Target Support Files/Pods-ios-sdk-swift-examples/Pods-ios-sdk-swift-examples.release.xcconfig"; sourceTree = "<group>"; };
 		47D8E3E02727AA6C003708E6 /* ThirdPartyArViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThirdPartyArViewController.swift; sourceTree = "<group>"; };
 		492153422681F4C500BAC68D /* ArViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ArViewController.swift; path = Examples/ArViewController.swift; sourceTree = "<group>"; };
 		4921534C26820F0200BAC68D /* Models.scnassets */ = {isa = PBXFileReference; lastKnownFileType = wrapper.scnassets; path = Models.scnassets; sourceTree = "<group>"; };
-		51BEBAA7CF12D82EF91D31DC /* Pods_ios_sdk_swift_examples.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ios_sdk_swift_examples.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		85E332162170763D00899479 /* MapViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MapViewController.swift; path = Examples/MapViewController.swift; sourceTree = "<group>"; };
 		BC4017AB1CBCF00D007332F4 /* swift-examples.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "swift-examples.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC4017AE1CBCF00D007332F4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -47,26 +45,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				29C63965501CBD4771C78781 /* Pods_ios_sdk_swift_examples.framework in Frameworks */,
+				A20000012D00000100BBBBBB /* IndoorAtlas in Frameworks */,
+				A20000022D00000100BBBBBB /* SVProgressHUD in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		9AF13BDCF5540B6DE6665DA4 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				37D70F96E9627BD7CA6C0887 /* Pods-ios-sdk-swift-examples.debug.xcconfig */,
-				3D87ADC8456ADF0CD3DD2634 /* Pods-ios-sdk-swift-examples.release.xcconfig */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
 		AD74FCD41A45234E0AC0CD71 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				51BEBAA7CF12D82EF91D31DC /* Pods_ios_sdk_swift_examples.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -76,7 +65,6 @@
 			children = (
 				BC4017AD1CBCF00D007332F4 /* ios-sdk-swift-examples */,
 				BC4017AC1CBCF00D007332F4 /* Products */,
-				9AF13BDCF5540B6DE6665DA4 /* Pods */,
 				AD74FCD41A45234E0AC0CD71 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -124,17 +112,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = BC4017BD1CBCF00D007332F4 /* Build configuration list for PBXNativeTarget "ios-sdk-swift-examples" */;
 			buildPhases = (
-				B3F62799147A638622EA9FEC /* [CP] Check Pods Manifest.lock */,
 				BC4017A71CBCF00D007332F4 /* Sources */,
 				BC4017A81CBCF00D007332F4 /* Frameworks */,
 				BC4017A91CBCF00D007332F4 /* Resources */,
-				3EAD004314E36ACD0608D4D4 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "ios-sdk-swift-examples";
+			packageProductDependencies = (
+				A20000032D00000100BBBBBB /* IndoorAtlas */,
+				A20000052D00000100BBBBBB /* SVProgressHUD */,
+			);
 			productName = "ios-sdk-swift-examples";
 			productReference = BC4017AB1CBCF00D007332F4 /* swift-examples.app */;
 			productType = "com.apple.product-type.application";
@@ -157,7 +147,7 @@
 				};
 			};
 			buildConfigurationList = BC4017A61CBCF00D007332F4 /* Build configuration list for PBXProject "ios-sdk-swift-examples" */;
-			compatibilityVersion = "Xcode 3.2";
+			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -166,6 +156,10 @@
 				Base,
 			);
 			mainGroup = BC4017A21CBCF00D007332F4;
+			packageReferences = (
+				A20000042D00000100BBBBBB /* XCRemoteSwiftPackageReference "ios-spm" */,
+				A20000062D00000100BBBBBB /* XCRemoteSwiftPackageReference "SVProgressHUD" */,
+			);
 			productRefGroup = BC4017AC1CBCF00D007332F4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -188,47 +182,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		3EAD004314E36ACD0608D4D4 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ios-sdk-swift-examples/Pods-ios-sdk-swift-examples-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/SVProgressHUD/SVProgressHUD.framework",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IndoorAtlas/IndoorAtlas.framework/IndoorAtlas",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SVProgressHUD.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/IndoorAtlas.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ios-sdk-swift-examples/Pods-ios-sdk-swift-examples-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		B3F62799147A638622EA9FEC /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ios-sdk-swift-examples-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		BC4017A71CBCF00D007332F4 /* Sources */ = {
@@ -307,7 +260,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -349,7 +302,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -360,7 +313,6 @@
 		};
 		BC4017BE1CBCF00D007332F4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 37D70F96E9627BD7CA6C0887 /* Pods-ios-sdk-swift-examples.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -369,7 +321,10 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "ios-sdk-swift-examples/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.indooratlas.ios-sdk-swift-examples";
 				PRODUCT_NAME = "swift-examples";
 				PROVISIONING_PROFILE = "";
@@ -380,7 +335,6 @@
 		};
 		BC4017BF1CBCF00D007332F4 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3D87ADC8456ADF0CD3DD2634 /* Pods-ios-sdk-swift-examples.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
@@ -389,7 +343,10 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "ios-sdk-swift-examples/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.indooratlas.ios-sdk-swift-examples";
 				PRODUCT_NAME = "swift-examples";
 				PROVISIONING_PROFILE = "";
@@ -420,6 +377,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A20000042D00000100BBBBBB /* XCRemoteSwiftPackageReference "ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/IndoorAtlas/ios-spm";
+			requirement = {
+				kind = exactVersion;
+				version = 3.8.1;
+			};
+		};
+		A20000062D00000100BBBBBB /* XCRemoteSwiftPackageReference "SVProgressHUD" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SVProgressHUD/SVProgressHUD";
+			requirement = {
+				kind = exactVersion;
+				version = 2.3.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A20000032D00000100BBBBBB /* IndoorAtlas */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A20000042D00000100BBBBBB /* XCRemoteSwiftPackageReference "ios-spm" */;
+			productName = IndoorAtlas;
+		};
+		A20000052D00000100BBBBBB /* SVProgressHUD */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A20000062D00000100BBBBBB /* XCRemoteSwiftPackageReference "SVProgressHUD" */;
+			productName = SVProgressHUD;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BC4017A31CBCF00D007332F4 /* Project object */;
 }
