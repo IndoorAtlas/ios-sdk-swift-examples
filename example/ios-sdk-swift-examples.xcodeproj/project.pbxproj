@@ -384,7 +384,7 @@
 			repositoryURL = "https://github.com/IndoorAtlas/ios-spm";
 			requirement = {
 				kind = exactVersion;
-				version = 3.8.1;
+				version = 3.8.2;
 			};
 		};
 		A20000062D00000100BBBBBB /* XCRemoteSwiftPackageReference "SVProgressHUD" */ = {

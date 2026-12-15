@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/IndoorAtlas/ios-spm",
       "state" : {
-        "revision" : "ab80263558fa06bbe01f5f9717acf2aa34159d46",
-        "version" : "3.8.1"
+        "revision" : "f5c363b4c5919692e2c6576f0023540a532ca1e2",
+        "version" : "3.8.2"
       }
     },
     {
